@@ -13,7 +13,7 @@ By the end of this assignment you should be able to:
 - Load a CSV dataset with **Pandas** and understand its structure (rows, columns, data types, missing values).
 - Use **NumPy** arrays and Pandas **groupby** to summarise data.
 - Draw simple plots and **read patterns from data** before building any model.
-- Understand what a **classification problem** looks like in supervised learning.
+- Understand what a **classification problem** looks like in supervised learning and apply models. 
 - Use **fork → branch → commit → push → Pull Request** to contribute to someone else's repository.
 
 ---
