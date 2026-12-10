@@ -49,8 +49,8 @@ Create a Jupyter notebook named **`yourname_day4.ipynb`** (for example `saransh_
    - a histogram of `PetalLengthCm`
    - a scatter plot of `PetalLengthCm` vs `PetalWidthCm`, coloured by species
    - a box plot of `SepalWidthCm` for each species
-6. **Observations (Markdown cell, in your own words, 4 to 5 lines).** Which species is easiest to separate from the others? Which two species overlap? Which features separate the species best, and why do you think so?
-7. **Bonus (optional).** Split the data 80/20 with `train_test_split`, train a KNN or Decision Tree classifier and print its accuracy.
+
+6.  Split the data 80/20 with `train_test_split`, train a KNN or Decision Tree classifier and print its accuracy.
 
 ---
 
